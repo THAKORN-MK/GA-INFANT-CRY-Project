@@ -1,5 +1,9 @@
 # GA Open-Set InfantCry — บันทึกเริ่มงาน 15 ธันวาคม 2026
 
+## วิธีการรวมของโครงการ
+
+อ่าน [Methodology รวม](reports/METHODOLOGY.md) สำหรับวิธีการทั้งหมด ตั้งแต่ LOCO/GA-1, การซ่อนคลาส, Dual GA 1.0–4.0, GA-2/HDBSCAN, ตัวชี้วัด, การรันบน GPU และข้อจำกัดของการตีความผล
+
 ## Dual GA 4.0 — ฝึกใหม่และค้นหากลุ่มจาก Unknown Pool ใหม่
 
 เปิดโฟลเดอร์ GA ใน VS Code ผ่าน WSL Ubuntu-22.04 แล้วกด **Ctrl+Shift+B** เลือกงาน **Dual GA 4.0 | LOCO training and discovery on GPU** ใช้ environment `~/.venvs/ga-openset-cry` เดิมและข้อมูล development เดิม ต้องมีผล 3.0 ระยะ 2 ตาม [ไฟล์ตั้งค่า](configs/dual_ga_4.json)
