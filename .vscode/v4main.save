@@ -1,0 +1,300 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Dual GA 4.0 | LOCO training and discovery on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga_4.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga_4.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Dual GA 4.0 | Refine discovery on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga_4_refine.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga_4_refine.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Dual GA 3.0 | Phase 2 - GA-2 and HDBSCAN on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga_3_phase2.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga_3_phase2.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Dual GA 3.0 | Phase 1 - GA-2 and HDBSCAN on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga_3.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga_3.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Dual GA 2.0 | LOCO and discovery on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga_2.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga_2.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "Dual GA 1.0 | Train and cluster on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/dual_ga.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/dual_ga.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "GA LOCO-2.1 | Train on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/experiment_loco_2.py",
+                "--execute",
+                "--protocol",
+                "2.1"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/experiment_loco_2.py --execute --protocol 2.1"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "GA LOCO-2.0 | Train on GPU",
+            "type": "process",
+            "command": "${env:HOME}/.venvs/ga-openset-cry/bin/python",
+            "args": [
+                "-B",
+                "-u",
+                "src/experiment_loco_2.py",
+                "--execute"
+            ],
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "-d",
+                    "Ubuntu-22.04",
+                    "--",
+                    "bash",
+                    "-lc",
+                    "OPENBLAS_NUM_THREADS=1 exec ~/.venvs/ga-openset-cry/bin/python -B -u src/experiment_loco_2.py --execute"
+                ]
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "OPENBLAS_NUM_THREADS": "1"
+                }
+            },
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        }
+    ]
+}
+

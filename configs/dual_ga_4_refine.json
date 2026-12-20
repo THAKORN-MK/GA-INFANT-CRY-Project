@@ -1,0 +1,11 @@
+{
+  "version": "Dual-GA-4.0-refine",
+  "parent": "20261219T020613Z_dual4_2d419a2fb8",
+  "receipt": "a44189334929c68b0709bfef40e43b099d9f3ea3d39af608aaeff51d9cf38a19",
+  "q": 0.1,
+  "seeds": [107, 229, 343, 457, 571],
+  "budget": 120,
+  "shortlist": 8,
+  "selection_draws": 25,
+  "audit_draws": 50
+}

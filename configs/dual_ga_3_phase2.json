@@ -1,0 +1,20 @@
+{
+  "version": "Dual-GA-3.0-phase2",
+  "previous": "20261218T235639Z_dual3_3a0d4846cf",
+  "receipt": "bce2a47770b4cd3aa565962834a31a0733808dd57a6d73d70f844b18849d65d8",
+  "seeds": [42, 123, 256, 512, 999],
+  "arms": ["joint", "fixed"],
+  "primary": "joint_selected",
+  "budget": 300,
+  "population": 32,
+  "elite": 8,
+  "immigrants": 0.2,
+  "small_pool": 100,
+  "focus_probability": 0.8,
+  "shortlist": 10,
+  "screen_draws": 5,
+  "validation_draws": 30,
+  "validation_seed": 320016,
+  "audit_draws": 50,
+  "audit_seed": 320017
+}

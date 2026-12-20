@@ -1,0 +1,19 @@
+{
+  "version": "Dual-GA-4.0",
+  "previous": "20261219T012430Z_dual3p2_c8281bcbfd",
+  "receipt": "3ffefb8d2c9b9fd1e258f8a961021bad7c40db8e5fd3a56bb434cb76afa4af65",
+  "primary": "batch",
+  "arms": ["batch", "solo"],
+  "ga1_budget": 32,
+  "ensemble": 5,
+  "quantiles": [0.08, 0.10, 0.125, 0.15, 0.175, 0.20, 0.225, 0.25, 0.275, 0.30, 0.325, 0.35],
+  "batch_weights": [0.25, 0.5, 0.75, 1.0],
+  "inner_recall": 0.77,
+  "seeds": [42,123,256,512,999],
+  "ga2_budget": 100,
+  "shortlist": 6,
+  "screen_draws": 5,
+  "selection_draws": 25,
+  "audit_draws": 50,
+  "targets": {"unknown_recall": 0.70, "discovery_recall": 0.50, "purity": 0.90}
+}

@@ -1,0 +1,12 @@
+{
+  "version": "LOCO-2.1",
+  "base_protocol_sha256": "625fb8760193c38707a2ae978ea0dec6b9bad3be66b4a9bc4e5a7336eff029d5",
+  "initial_population": 16,
+  "elite": 5,
+  "children": 8,
+  "immigrants": 3,
+  "expected_mutations": 6,
+  "quantiles": [0.05, 0.075, 0.10],
+  "max_inner_known_false_rejection": 0.10,
+  "weights": {"unknown_recall": 0.55, "known_macro_f1": 0.30, "known_acceptance": 0.15}
+}

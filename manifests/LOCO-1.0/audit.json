@@ -1,0 +1,48 @@
+{
+  "protocol": "LOCO-1.0",
+  "manifest_sha256": "3545a6bbf660ea5e8552ca1f9e3818c7f06e88d15db2c17d5bb40f7d4ef41f8c",
+  "config_sha256": "74c6832c630cb013a96ef1100b8be1d70ffeae4c6642cc67eebb6f5a75a3708f",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "records": 1045,
+  "groups": 1045,
+  "classes": {
+    "belly_pain": 117,
+    "burping": 175,
+    "discomfort": 97,
+    "hungry": 145,
+    "tired": 511
+  },
+  "roles": {
+    "belly_pain": {
+      "unknown_eval": 117,
+      "search_train": 558,
+      "known_calibration": 182,
+      "known_eval": 188
+    },
+    "burping": {
+      "search_train": 521,
+      "unknown_eval": 175,
+      "known_calibration": 179,
+      "known_eval": 170
+    },
+    "discomfort": {
+      "search_train": 573,
+      "unknown_eval": 97,
+      "known_calibration": 183,
+      "known_eval": 192
+    },
+    "hungry": {
+      "search_train": 536,
+      "unknown_eval": 145,
+      "known_calibration": 184,
+      "known_eval": 180
+    },
+    "tired": {
+      "search_train": 320,
+      "unknown_eval": 511,
+      "known_calibration": 104,
+      "known_eval": 110
+    }
+  },
+  "assignments_sha256": "0bab1ef33230b26cde6731f2509a334f48fe3cb5f18939becaa7722b0dc79d0c"
+}

@@ -1,0 +1,9 @@
+{
+  "version": "Dual-GA-2.0",
+  "ga1_settings_sha256": "44fea49fc9bca98eecfa266a9ffb63cef54e28d84a1fae4b1f1e2b1b0c873596",
+  "ga2_settings_sha256": "5236472d45302ed92a2a4d4f15e3b931d3cb53df2855c530cbb8881a697ce0a6",
+  "shuffle_seed": 20261219,
+  "min_hidden_purity": 0.80,
+  "min_discovery_recall": 0.10,
+  "min_purity_gain_exclusive": 0.0
+}

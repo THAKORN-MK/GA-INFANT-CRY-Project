@@ -1,0 +1,16 @@
+{
+  "version": "Dual-GA-1.0",
+  "seed": 42,
+  "binary_assignments_sha256": "1db62e4f51d3732f00545c8124cf31cc3e7198e1b24e15f80d6f618b1ef2b47f",
+  "binary_oof_sha256": "9ee66b50d7f6fceb25758e0ad86ca3977a88eacd4db89e265713d37ff80949bb",
+  "budget": 60,
+  "quantile": 0.075,
+  "min_cluster_size": 6,
+  "min_samples": 3,
+  "min_pool": 24,
+  "discovery_features": 12,
+  "subsample": 0.8,
+  "search_repeats": 5,
+  "audit_repeats": 20,
+  "min_stability": 0.75
+}

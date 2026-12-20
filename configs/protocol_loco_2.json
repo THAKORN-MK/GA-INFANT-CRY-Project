@@ -1,0 +1,11 @@
+{
+  "version": "LOCO-2.0",
+  "base_protocol_version": "LOCO-1.0",
+  "base_config_sha256": "74c6832c630cb013a96ef1100b8be1d70ffeae4c6642cc67eebb6f5a75a3708f",
+  "base_assignments_sha256": "0bab1ef33230b26cde6731f2509a334f48fe3cb5f18939becaa7722b0dc79d0c",
+  "seed": 42,
+  "population": 12,
+  "unique_mask_budget": 60,
+  "mutation_per_gene": 0.002551020408163265,
+  "fitness_weights": {"known_macro_f1": 0.4, "unknown_recall": 0.3, "known_acceptance": 0.3}
+}

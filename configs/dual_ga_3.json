@@ -1,0 +1,19 @@
+{
+  "version": "Dual-GA-3.0-phase1",
+  "source": "20261218T231309Z_dual2_a6e0b3c64a",
+  "receipt_sha256": "8d1c3e5b14412cdb91047a7455f3920140772259ae152b09b9f5020c377e9cff",
+  "environment_sha256": "39c41d6a666affbf0e3fd7f067c1c3c5babaafca28724956c9c3b916b96b0cde",
+  "seeds": [42, 123, 256, 512, 999],
+  "budget_per_seed": 300,
+  "population": 32,
+  "immigrant_probability": 0.20,
+  "feature_range": [8, 64],
+  "cluster_size_range": [4, 30],
+  "samples_range": [2, 12],
+  "epsilon_factors": [0, 0.5, 0.75, 1, 1.25],
+  "search_repeats": 10,
+  "audit_repeats": 50,
+  "audit_seed": 731029,
+  "agreement": 0.60,
+  "weights": {"stability": 0.40, "density": 0.25, "stable_coverage": 0.20, "separation": 0.10, "reduction": 0.05}
+}

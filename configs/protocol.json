@@ -1,0 +1,26 @@
+{
+  "version": "LOCO-1.0",
+  "source_run": "20260821T164332Z_490383ff",
+  "manifest_sha256": "3545a6bbf660ea5e8552ca1f9e3818c7f06e88d15db2c17d5bb40f7d4ef41f8c",
+  "labels": [
+    "belly_pain",
+    "burping",
+    "discomfort",
+    "hungry",
+    "tired"
+  ],
+  "inner_folds": [
+    1,
+    2,
+    3
+  ],
+  "calibration_fold": 4,
+  "known_eval_fold": 5,
+  "seed": 42,
+  "population": 12,
+  "generations": 5,
+  "mutation_per_gene": 0.002551020408163265,
+  "svm_C": 1,
+  "svm_gamma": "scale",
+  "known_score_quantile": 0.05
+}
