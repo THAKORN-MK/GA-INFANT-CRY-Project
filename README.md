@@ -6,6 +6,8 @@
 
 อ่าน [ผลการทดลองรวม](reports/RESULTS.md) สำหรับผลเปรียบเทียบ LOCO, GA กับ Random Search, Dual GA 2.0–4.0 และผลแยกรายคลาส
 
+อ่าน [รายงาน Dual GA 4.0 แบบละเอียด](reports/RESULTS_DUAL_GA_4_DETAILED.md) สำหรับการวิเคราะห์รายคลาส, batch เทียบ solo, target ที่ผ่าน/ไม่ผ่าน และข้อเสนอปรับปรุง
+
 ## Dual GA 4.0 — ฝึกใหม่และค้นหากลุ่มจาก Unknown Pool ใหม่
 
 เปิดโฟลเดอร์ GA ใน VS Code ผ่าน WSL Ubuntu-22.04 แล้วกด **Ctrl+Shift+B** เลือกงาน **Dual GA 4.0 | LOCO training and discovery on GPU** ใช้ environment `~/.venvs/ga-openset-cry` เดิมและข้อมูล development เดิม ต้องมีผล 3.0 ระยะ 2 ตาม [ไฟล์ตั้งค่า](configs/dual_ga_4.json)
