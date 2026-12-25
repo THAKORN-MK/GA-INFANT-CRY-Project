@@ -2,6 +2,8 @@
 
 ## วิธีการรวมของโครงการ
 
+อ่าน [ระเบียบวิธีวิจัยฉบับที่ 2 พร้อมแผนภาพ Mermaid](reports/METHODOLOGY_V2.md) สำหรับ [ขั้นตอนที่รันจริง](reports/METHODOLOGY_V2.md#method) · [ประเมินผลรายขั้นและรายคลาส](reports/METHODOLOGY_V2.md#evaluation) · [ทบทวนข้อมูลรั่วไหลและการทำซ้ำ](reports/METHODOLOGY_V2.md#review)
+
 อ่าน [Methodology รวม](reports/METHODOLOGY.md) สำหรับวิธีการทั้งหมด ตั้งแต่ LOCO/GA-1, การซ่อนคลาส, Dual GA 1.0–4.0, GA-2/HDBSCAN, ตัวชี้วัด, การรันบน GPU และข้อจำกัดของการตีความผล
 
 อ่าน [ผลการทดลองรวม](reports/RESULTS.md) สำหรับผลเปรียบเทียบ LOCO, GA กับ Random Search, Dual GA 2.0–4.0 และผลแยกรายคลาส
@@ -16,7 +18,7 @@
 
 เปิดโฟลเดอร์ GA ใน VS Code ผ่าน WSL Ubuntu-22.04 แล้วกด **Ctrl+Shift+B** เลือกงาน **Dual GA 4.0 | LOCO training and discovery on GPU** ใช้ environment `~/.venvs/ga-openset-cry` เดิมและข้อมูล development เดิม ต้องมีผล 3.0 ระยะ 2 ตาม [ไฟล์ตั้งค่า](configs/dual_ga_4.json)
 
-- [แผนการทดลอง](reports/METHODS_DUAL_GA_4.md) · [รายงานเทียบ 3.0 ระยะ 2](reports/RESULTS_DUAL_GA_4.md)
+- [แผนการทดลอง](reports/METHODS_DUAL_GA_4.md) · [รายงานเทียบ 3.0 ระยะ 2](reports/RESULTS_DUAL_GA_4_DETAILED.md)
 - ใช้ `python -B src/dual_ga_4.py` เพื่อตรวจข้อมูลอย่างเดียว งาน VS Code เพิ่ม `--execute` เพื่อรันเต็ม เมื่อเสร็จตรวจรอบที่มี `runs/*_dual4_*/complete.json` และ `results.csv` 10 แถว พร้อม `seeds.csv` 50 แถว
 - `batch` ใช้บริบทจากเวกเตอร์ของคลิปที่นำมาประเมินพร้อมกัน ส่วน `solo` ตัดสิน Unknown ทีละคลิป ทั้งคู่จัดกลุ่มในแต่ละ pool หลังคัดกรอง ดูผลรายคลิปใน `<คลาสที่ซ่อน>/<วิธี>/predictions.csv`
 - ตรวจโมเดลที่บันทึกเองในเครื่องด้วย `python -B src/verify_dual_ga_4.py <โฟลเดอร์ผลที่เชื่อถือได้>` สคริปต์ใช้ GPU โหลดโมเดลซ้ำผ่าน joblib
