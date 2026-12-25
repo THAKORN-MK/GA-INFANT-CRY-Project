@@ -8,6 +8,10 @@
 
 อ่าน [รายงาน Dual GA 4.0 แบบละเอียด](reports/RESULTS_DUAL_GA_4_DETAILED.md) สำหรับการวิเคราะห์รายคลาส, batch เทียบ solo, target ที่ผ่าน/ไม่ผ่าน และข้อเสนอปรับปรุง
 
+ดู [Workflow ระบบ](reports/WORKFLOW.md) สำหรับแผนภาพและขั้นตอนตั้งแต่ Audio Dataset ถึง GA-2/HDBSCAN และ human/external validation
+
+ดู [Technical Handoff](reports/TECHNICAL_HANDOFF.md) สำหรับผลที่ freeze, หลักฐานการเทรน, ข้อมูลรายคลาส, runtime และรายการข้อมูลที่ยังต้องเติมในเปเปอร์
+
 ## Dual GA 4.0 — ฝึกใหม่และค้นหากลุ่มจาก Unknown Pool ใหม่
 
 เปิดโฟลเดอร์ GA ใน VS Code ผ่าน WSL Ubuntu-22.04 แล้วกด **Ctrl+Shift+B** เลือกงาน **Dual GA 4.0 | LOCO training and discovery on GPU** ใช้ environment `~/.venvs/ga-openset-cry` เดิมและข้อมูล development เดิม ต้องมีผล 3.0 ระยะ 2 ตาม [ไฟล์ตั้งค่า](configs/dual_ga_4.json)
